@@ -1,8 +1,8 @@
-from tkinter import messagebox, simpledialog, ttk
 from pathlib import Path
 from datetime import date
 import tkinter as tk
 import json
+from tkinter import messagebox, simpledialog, ttk
 
 DEFAULT_GOAL = 33
 SAVE_FILE = Path.home() / ".tasbeeh_custom_counts.json"
